@@ -1,0 +1,4 @@
+Cluster,Customer_Count,Average_Recency,Average_Frequency,Average_Monetary,Customer_Type
+0,3232,41.43,4.68,1382.21,High-Value Customers
+1,25,18.88,67.4,68945.51,High-Value Customers
+2,1081,247.03,1.58,428.21,Low-Engagement Customers
